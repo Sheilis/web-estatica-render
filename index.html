@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Práctica 12 · Render</title>
+</head>
+<body>
+    <h1>Mi web estática en Render</h1>
+    <button id="probar" type="button">Probar JavaScript</button>
+    <p id="resultado"></p>
+
+    <script>
+        document.getElementById('probar').addEventListener('click', () => {
+            document.getElementById('resultado').textContent = 'JavaScript funciona';
+        });
+    </script>
+</body>
+</html>
